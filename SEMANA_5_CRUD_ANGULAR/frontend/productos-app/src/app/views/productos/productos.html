@@ -1,0 +1,83 @@
+<!-- Mensaje de confirmación -->
+<div *ngIf="mensaje()" class="alert alert-{{ mensaje()?.tipo }} alert-dismissible fade show" role="alert">
+  <strong>{{ mensaje()?.texto }}</strong>
+  <button type="button" class="btn-close" (click)="mensaje.set(null)"></button>
+</div>
+
+<div class="row g-4">
+  <!-- Formulario para insertar / editar -->
+  <div class="col-md-4">
+    <div class="card shadow-sm">
+      <div class="card-header bg-primary text-white">
+        {{ editando ? 'Editar Producto' : 'Nuevo Producto' }}
+      </div>
+      <div class="card-body">
+        <form (ngSubmit)="guardar()">
+          <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input type="text" class="form-control" [(ngModel)]="productoForm.nombre" name="nombre" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Descripción</label>
+            <input type="text" class="form-control" [(ngModel)]="productoForm.descripcion" name="descripcion">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Precio ($)</label>
+            <input type="number" step="0.01" class="form-control" [(ngModel)]="productoForm.precio" name="precio" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Stock</label>
+            <input type="number" class="form-control" [(ngModel)]="productoForm.stock" name="stock" required>
+          </div>
+          <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-success w-100">
+              {{ editando ? 'Actualizar' : 'Guardar' }}
+            </button>
+            <button *ngIf="editando" type="button" class="btn btn-secondary" (click)="limpiarFormulario()">
+              Cancelar
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tabla de registros -->
+  <div class="col-md-8">
+    <div class="card shadow-sm">
+      <div class="card-header bg-dark text-white">
+        Listado de Productos
+      </div>
+      <div class="card-body p-0">
+        <table class="table table-striped table-hover mb-0">
+          <thead class="table-light">
+            <tr>
+              <th>ID</th>
+              <th>Nombre</th>
+              <th>Descripción</th>
+              <th>Precio</th>
+              <th>Stock</th>
+              <th class="text-center">Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let p of productos()">
+              <td>{{ p.id }}</td>
+              <td>{{ p.nombre }}</td>
+              <td>{{ p.descripcion }}</td>
+              <td>{{ p.precio | currency }}</td>
+              <td>{{ p.stock }}</td>
+              <td class="text-center">
+                <button class="btn btn-warning btn-sm me-1" (click)="seleccionarParaEditar(p)">Editar</button>
+                <button class="btn btn-danger btn-sm" (click)="eliminar(p.id)">Eliminar</button>
+              </td>
+            </tr>
+            <tr *ngIf="productos().length === 0">
+              <td colspan="6" class="text-center py-3 text-muted">No hay productos registrados.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
