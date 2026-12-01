@@ -1,0 +1,42 @@
+<main class="dashboard-wrapper">
+  <section class="dashboard-card" aria-labelledby="dash-title">
+    <header class="dash-header">
+      <div>
+        <h1 id="dash-title">Panel protegido</h1>
+        <p class="subtitle">
+          Usuario en UI (localStorage): <strong>{{ displayUsername() || 'No definido' }}</strong>
+        </p>
+      </div>
+      <button type="button" class="btn-secondary" (click)="logout()" [disabled]="isLoggingOut()">
+        {{ isLoggingOut() ? 'Cerrando...' : 'Cerrar sesión' }}
+      </button>
+    </header>
+
+    <div class="meta-box">
+      <p><strong>Estado validado en backend:</strong> {{ session().isAuthenticated ? 'Activa' : 'Inactiva' }}</p>
+      <p><strong>Rol:</strong> {{ session().role || 'N/A' }}</p>
+      <p><strong>Expira (UTC):</strong> {{ session().expiresAt || 'N/A' }}</p>
+    </div>
+
+    @if (statusMessage()) {
+      <div class="alert alert-ok" role="status" aria-live="polite">
+        {{ statusMessage() }}
+      </div>
+    }
+
+    @if (errorMessage()) {
+      <div class="alert alert-err" role="alert" aria-live="assertive">
+        {{ errorMessage() }}
+      </div>
+    }
+
+    <div class="actions">
+      <button type="button" class="btn-primary" (click)="checkSessionNow()">
+        Revalidar sesión (/me)
+      </button>
+      <button type="button" class="btn-outline" (click)="testAdminEndpoint()">
+        Probar ruta Admin (/admin-check)
+      </button>
+    </div>
+  </section>
+</main>
