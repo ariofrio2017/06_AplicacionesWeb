@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "l3z/A7tRD+o=",
+  "dgSpecHash": "2Sw1zVZcSkw=",
   "success": true,
-  "projectFilePath": "C:\\Proyectos\\UNIANDES\\SEMANA3_TAREA\\Semana3_CRUD_Clientes\\Semana3_CRUD_Clientes.csproj",
+  "projectFilePath": "C:\\Proyectos\\UNIANDES\\Semana3_CRUD_Clientes\\Semana3_CRUD_Clientes.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\andyf\\.nuget\\packages\\azure.core\\1.41.0\\azure.core.1.41.0.nupkg.sha512",
     "C:\\Users\\andyf\\.nuget\\packages\\azure.identity\\1.12.1\\azure.identity.1.12.1.nupkg.sha512",

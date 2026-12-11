@@ -1,0 +1,58 @@
+<div class="pagina-facturas">
+  <div class="tarjeta-principal">
+    <div class="encabezado-menu">
+      <div>
+        <h1>Menú de Facturas</h1>
+        <p class="subtitulo">Consulta de comprobantes emitidos y descarga del RIDE en PDF</p>
+      </div>
+      <button type="button" class="btn-secundario" (click)="cargarFacturas()" [disabled]="cargando()">
+        {{ cargando() ? 'Actualizando...' : 'Actualizar' }}
+      </button>
+    </div>
+
+    <div *ngIf="cargando()" class="estado-info">
+      Cargando facturas desde el servidor...
+    </div>
+
+    <div *ngIf="errorMensaje()" class="estado-error">
+      {{ errorMensaje() }}
+    </div>
+
+    <div *ngIf="!cargando() && !errorMensaje() && facturas().length === 0" class="estado-info">
+      No hay facturas registradas para mostrar.
+    </div>
+
+    <div *ngIf="!cargando() && facturas().length > 0" class="tabla-contenedor">
+      <table class="tabla-facturas">
+        <thead>
+          <tr>
+            <th>No. Comprobante</th>
+            <th>Fecha Emisión</th>
+            <th>Cliente</th>
+            <th>Identificación</th>
+            <th>Forma de Pago</th>
+            <th class="col-derecha">Total</th>
+            <th class="col-centro">RIDE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let factura of facturas()">
+            <td class="comprobante">{{ factura.numeroComprobante }}</td>
+            <td>{{ factura.fechaEmision | date:'dd/MM/yyyy HH:mm' }}</td>
+            <td class="cliente">{{ factura.nombreCliente }}</td>
+            <td class="mono">{{ factura.identificacionCliente }}</td>
+            <td>
+              <span class="insignia-pago">{{ factura.formaPago }}</span>
+            </td>
+            <td class="col-derecha monto">${{ factura.total | number:'1.2-2' }}</td>
+            <td class="col-centro">
+              <button type="button" class="btn-ride" (click)="imprimirRide(factura)">
+                Imprimir RIDE (PDF)
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

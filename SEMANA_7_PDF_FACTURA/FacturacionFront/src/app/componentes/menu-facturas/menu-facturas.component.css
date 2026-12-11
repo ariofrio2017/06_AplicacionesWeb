@@ -1,0 +1,184 @@
+.pagina-facturas {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 32px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #0f172a;
+}
+
+.tarjeta-principal {
+  max-width: 1120px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  padding: 24px 28px;
+  border: 1px solid #e2e8f0;
+}
+
+.encabezado-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+  flex-wrap: wrap;
+}
+
+.encabezado-menu h1 {
+  margin: 0;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.subtitulo {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.tabla-contenedor {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.tabla-facturas {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.tabla-facturas thead {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.tabla-facturas th {
+  padding: 12px 14px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.tabla-facturas td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.tabla-facturas tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.tabla-facturas tbody tr:hover {
+  background: #eff6ff;
+}
+
+.tabla-facturas tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.comprobante {
+  font-weight: 600;
+  color: #1e3a8a;
+  white-space: nowrap;
+}
+
+.cliente {
+  font-weight: 500;
+}
+
+.mono {
+  font-family: Consolas, monospace;
+  font-size: 0.88rem;
+  color: #334155;
+}
+
+.col-derecha {
+  text-align: right !important;
+}
+
+.col-centro {
+  text-align: center !important;
+}
+
+.monto {
+  font-weight: 700;
+  color: #0f172a;
+  white-space: nowrap;
+}
+
+.insignia-pago {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: #e0f2fe;
+  color: #0369a1;
+  white-space: nowrap;
+}
+
+.btn-ride {
+  background: #1d4ed8;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  padding: 8px 14px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+  white-space: nowrap;
+}
+
+.btn-ride:hover {
+  background: #1e40af;
+}
+
+.btn-ride:active {
+  transform: scale(0.98);
+}
+
+.btn-secundario {
+  background: #f8fafc;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 8px 14px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-secundario:hover:not(:disabled) {
+  background: #e2e8f0;
+}
+
+.btn-secundario:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.estado-info {
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+}
+
+.estado-error {
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-weight: 500;
+}

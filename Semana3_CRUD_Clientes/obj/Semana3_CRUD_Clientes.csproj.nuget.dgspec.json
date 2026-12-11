@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Proyectos\\UNIANDES\\SEMANA3_TAREA\\Semana3_CRUD_Clientes\\Semana3_CRUD_Clientes.csproj": {}
+    "C:\\Proyectos\\UNIANDES\\Semana3_CRUD_Clientes\\Semana3_CRUD_Clientes.csproj": {}
   },
   "projects": {
-    "C:\\Proyectos\\UNIANDES\\SEMANA3_TAREA\\Semana3_CRUD_Clientes\\Semana3_CRUD_Clientes.csproj": {
+    "C:\\Proyectos\\UNIANDES\\Semana3_CRUD_Clientes\\Semana3_CRUD_Clientes.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Proyectos\\UNIANDES\\SEMANA3_TAREA\\Semana3_CRUD_Clientes\\Semana3_CRUD_Clientes.csproj",
+        "projectUniqueName": "C:\\Proyectos\\UNIANDES\\Semana3_CRUD_Clientes\\Semana3_CRUD_Clientes.csproj",
         "projectName": "Semana3_CRUD_Clientes",
-        "projectPath": "C:\\Proyectos\\UNIANDES\\SEMANA3_TAREA\\Semana3_CRUD_Clientes\\Semana3_CRUD_Clientes.csproj",
+        "projectPath": "C:\\Proyectos\\UNIANDES\\Semana3_CRUD_Clientes\\Semana3_CRUD_Clientes.csproj",
         "packagesPath": "C:\\Users\\andyf\\.nuget\\packages\\",
-        "outputPath": "C:\\Proyectos\\UNIANDES\\SEMANA3_TAREA\\Semana3_CRUD_Clientes\\obj\\",
+        "outputPath": "C:\\Proyectos\\UNIANDES\\Semana3_CRUD_Clientes\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

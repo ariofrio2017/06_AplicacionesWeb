@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Semana3_CRUD_Clientes")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aa03fd9935d1355075bc95a189730b45693f50b6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+03aa9173b11aa584202c0848305b2edee3b44f5c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Semana3_CRUD_Clientes")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Semana3_CRUD_Clientes")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
