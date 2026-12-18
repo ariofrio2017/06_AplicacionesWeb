@@ -1,0 +1,23 @@
+:root {
+  --fondo: #f4f7f4;
+  --superficie: #ffffff;
+  --borde: #dce6dd;
+  --texto: #1b2a21;
+  --texto-suave: #566b5e;
+  --verde: #2f6f4e;
+  --verde-oscuro: #22543a;
+  --verde-suave: #e6f0e8;
+  --error-bg: #fef3f2;
+  --error-txt: #b42318;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}

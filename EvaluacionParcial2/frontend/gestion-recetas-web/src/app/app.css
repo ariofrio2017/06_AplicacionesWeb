@@ -1,0 +1,60 @@
+.barra-superior {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--borde);
+}
+
+.contenedor {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.barra-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--verde-oscuro);
+  text-decoration: none;
+}
+
+.menu-nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.menu-nav a {
+  text-decoration: none;
+  color: var(--texto-suave);
+  font-weight: 600;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.menu-nav a:hover {
+  background: var(--verde-suave);
+  color: var(--verde-oscuro);
+}
+
+.menu-nav a.activo {
+  background: var(--verde);
+  color: #ffffff;
+}
+
+.contenido-principal {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}

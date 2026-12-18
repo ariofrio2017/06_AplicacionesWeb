@@ -1,0 +1,18 @@
+<header class="barra-superior">
+  <div class="contenedor barra-contenido">
+    <a routerLink="/" class="marca">
+      <span class="marca-icono">🌿</span>
+      <span>RecetasApp</span>
+    </a>
+
+    <nav class="menu-nav">
+      <a routerLink="/" routerLinkActive="activo" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
+      <a routerLink="/recetas" routerLinkActive="activo">Recetas</a>
+      <a routerLink="/ingredientes" routerLinkActive="activo">Ingredientes</a>
+    </nav>
+  </div>
+</header>
+
+<main class="contenedor contenido-principal">
+  <router-outlet />
+</main>
